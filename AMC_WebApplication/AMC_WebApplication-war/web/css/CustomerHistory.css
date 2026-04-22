@@ -1,0 +1,133 @@
+/* Base page styles */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, #f7fafc, #f1f5f9);
+  color: #0f172a;
+}
+
+/* Content area aligned with the sidebar */
+.main-content {
+  margin-left: 220px;
+  padding: 48px 56px;
+  min-height: 100vh;
+}
+
+/* Page heading */
+h2 {
+  margin: 0 0 20px;
+  font-weight: 800;
+  letter-spacing: .2px;
+  color: #0f172a;
+}
+
+/* Tabs container */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+/* Tab buttons */
+.tabs button {
+  appearance: none;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  font-weight: 700;
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: background .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+/* Hover and focus states for tabs */
+.tabs button:hover {
+  background: #f8fafc;
+}
+.tabs button:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.25);
+  border-color: #0ea5e9;
+}
+
+/* Optional active tab style (use by adding class="active" in markup if desired) */
+.tabs button.active {
+  background: #e0f2fe;
+  border-color: #0ea5e9;
+}
+
+/* Content panels for each tab */
+.tab-content {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px 20px 10px;
+  box-shadow: 0 10px 24px rgba(2, 6, 23, 0.06);
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 10px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Sticky header row for long lists */
+table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+/* Table cells */
+table th,
+table td {
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid #eef2f7;
+  font-size: 14px;
+}
+
+/* Header styling */
+table th {
+  background: linear-gradient(180deg, #0ea5e9, #0284c7);
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  font-weight: 800;
+  border-bottom: none;
+}
+
+/* Zebra rows and hover effect */
+table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+table tbody tr:hover {
+  background: #e6f4fb;
+}
+
+/* Responsive layout for small screens */
+@media (max-width: 900px) {
+  .main-content {
+    margin-left: 0;
+    padding: 24px;
+  }
+  .tab-content {
+    padding: 16px;
+  }
+  /* Enable horizontal scroll for wide tables */
+  .tab-content {
+    overflow-x: auto;
+  }
+  table th,
+  table td {
+    white-space: nowrap;
+  }
+}

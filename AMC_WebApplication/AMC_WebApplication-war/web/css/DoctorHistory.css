@@ -1,0 +1,150 @@
+/* Page base styles */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(180deg, #f7fafc, #eef2f7);
+  margin: 0;
+  padding: 0;
+  color: #0f172a;
+}
+
+/* Main content area */
+.main-content {
+  margin-left: 240px;
+  padding: 48px 56px;
+  background: #ffffff;
+  min-height: 100vh;
+}
+
+/* Page heading */
+h2 {
+  margin: 0 0 20px;
+  color: #0f172a;
+  font-weight: 800;
+  letter-spacing: .2px;
+  position: relative;
+}
+
+/* Accent underline on heading */
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #6366f1, #7c3aed);
+}
+
+/* Tabs container */
+.tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+/* Tab buttons */
+.tabs button {
+  appearance: none;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+
+/* Hover and focus states for tabs */
+.tabs button:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+}
+.tabs button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.25);
+  border-color: #6366f1;
+}
+
+/* Optional active tab style (apply class="active" in markup if needed) */
+.tabs button.active {
+  background: #eef2ff;
+  border-color: #6366f1;
+  color: #3730a3;
+}
+
+/* Panel wrapper for each tab */
+.tab-content {
+  margin-top: 6px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 10px 24px rgba(2, 6, 23, 0.06);
+}
+
+/* Section headings inside panels */
+.tab-content h3 {
+  margin: 0 0 12px;
+  color: #111827;
+  font-weight: 800;
+}
+
+/* Data table */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 8px;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Table header cells */
+table thead th {
+  position: sticky;           /* remains at top during scroll where supported */
+  top: 0;
+  z-index: 1;
+  padding: 12px 14px;
+  text-align: left;
+  color: #ffffff;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  background: linear-gradient(180deg, #6366f1, #7c3aed);
+  border: none;
+}
+
+/* Table body cells */
+table tbody td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #eef2f7;
+  color: #0f172a;
+}
+
+/* Zebra striping and row hover */
+table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+table tbody tr:hover {
+  background: #edf2ff;
+}
+
+/* Narrow screens */
+@media (max-width: 900px) {
+  .main-content {
+    margin-left: 0;
+    padding: 24px;
+  }
+  .tab-content {
+    padding: 16px;
+    overflow-x: auto;
+  }
+  table thead th,
+  table tbody td {
+    white-space: nowrap;
+  }
+}

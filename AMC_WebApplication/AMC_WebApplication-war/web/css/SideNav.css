@@ -1,0 +1,123 @@
+/* SideNav.css */
+
+/* Base typography */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Verdana, sans-serif;
+  color: #0f172a;
+}
+
+/* Sidebar container */
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;              /* top:0; right:auto; bottom:0; left:0 */
+  width: 250px;
+  height: 100vh;
+  background: linear-gradient(180deg, #0f4c5c, #0b3a47);
+  color: #ffffff;
+  box-shadow: 2px 0 14px rgba(2, 6, 23, 0.12);
+  padding-top: 16px;
+  overflow-y: auto;
+}
+
+/* Optional scrollbar polish for WebKit browsers */
+.sidebar::-webkit-scrollbar { width: 8px; }
+.sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 8px;
+}
+.sidebar::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.28); }
+
+/* Brand area */
+.sidebar .logo {
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: .3px;
+  text-align: center;
+  padding: 12px 16px;
+  margin: 0 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+/* Navigation list */
+.sidebar .nav-links {
+  list-style: none;
+  padding: 12px;
+  margin: 8px 0 0;
+  display: grid;
+  gap: 6px;
+}
+
+/* Each list item */
+.sidebar .nav-links li {
+  margin: 0;
+  padding: 0;
+}
+
+/* Link appearance */
+.sidebar .nav-links li a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 14px;
+  border-radius: 12px;
+  position: relative;
+  transition: background .15s ease, transform .06s ease, box-shadow .15s ease;
+  outline: none;
+}
+
+/* Hover state */
+.sidebar .nav-links li a:hover {
+  background: rgba(255, 255, 255, 0.10);
+  box-shadow: 0 4px 12px rgba(2, 6, 23, 0.18);
+}
+
+/* Focus ring for keyboard users */
+.sidebar .nav-links li a:focus-visible {
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.22);
+}
+
+/* Active/current page link (add class="active" in markup if needed) */
+.sidebar .nav-links li a.active {
+  background: rgba(255, 255, 255, 0.16);
+  font-weight: 800;
+}
+
+/* Left accent bar for active/hover */
+.sidebar .nav-links li a.active::before,
+.sidebar .nav-links li a:hover::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 60%;
+  border-radius: 999px;
+  background: #67e8f9; /* cyan accent */
+  opacity: 0.9;
+}
+
+/* Compact state on very small screens */
+@media (max-width: 900px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    inset: auto;
+    box-shadow: 0 6px 14px rgba(2, 6, 23, 0.12);
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+  }
+  .sidebar .logo {
+    margin: 0 16px;
+  }
+  .sidebar .nav-links {
+    grid-template-columns: 1fr;
+    padding: 12px 16px 18px;
+  }
+}

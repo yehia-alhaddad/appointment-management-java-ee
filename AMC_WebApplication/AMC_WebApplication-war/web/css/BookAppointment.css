@@ -1,0 +1,124 @@
+/* Page base styles */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(180deg, #f0f9ff, #ecfeff);
+  margin: 0;
+  padding: 0;
+  color: #0f172a;
+}
+
+/* Content area spacing relative to the sidebar */
+.main-content {
+  margin-left: 240px;
+  padding: 48px 56px;
+}
+
+/* Section heading */
+h2 {
+  color: #0E7490; /* teal */
+  margin: 0 0 24px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+/* Appointment form container */
+form {
+  background-color: #ffffff;
+  border: 0;
+  border-radius: 16px;
+  padding: 28px;
+  max-width: 720px;
+  margin: 0 auto;
+  box-shadow: 0 12px 28px rgba(2, 6, 23, 0.08);
+}
+
+/* Labels for inputs */
+form label {
+  font-weight: 700;
+  display: block;
+  margin: 10px 0 6px;
+  color: #0f172a;
+  font-size: 14px;
+}
+
+/* Text inputs and dropdowns */
+form input[type="text"],
+form select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 14px;
+  background: #fff;
+  color: #0f172a;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Input focus state */
+form input[type="text"]:focus,
+form select:focus {
+  outline: none;
+  border-color: #0E7490;
+  box-shadow: 0 0 0 4px rgba(14, 116, 144, 0.18);
+}
+
+/* Submit button */
+form input[type="submit"] {
+  background-color: #0E7490;
+  color: #ffffff;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.06s ease;
+}
+
+/* Submit hover/active states */
+form input[type="submit"]:hover {
+  background-color: #0B5C71;
+  box-shadow: 0 10px 22px rgba(14, 116, 144, 0.25);
+}
+form input[type="submit"]:active {
+  transform: translateY(1px);
+}
+
+/* Generic paragraphs (messages under the form) */
+p {
+  margin-top: 16px;
+  font-weight: 600;
+}
+
+/* Success message styling based on inline color */
+p[style*="color:green"] {
+  color: #065f46 !important;
+  background: #ecfdf5;
+  border-left: 6px solid #10B981;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+/* Error message styling based on inline color */
+p[style*="color:red"] {
+  color: #7f1d1d !important;
+  background: #fef2f2;
+  border-left: 6px solid #ef4444;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .main-content {
+    margin-left: 0;
+    padding: 24px;
+  }
+  form {
+    padding: 22px;
+    max-width: 100%;
+  }
+}

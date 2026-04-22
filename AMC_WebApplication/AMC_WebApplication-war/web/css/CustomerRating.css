@@ -1,0 +1,199 @@
+/* Base page styles */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f6f7fb;
+  color: #0f172a;
+}
+
+/* Main content area aligned with the sidebar */
+.main-content {
+  margin-left: 220px;
+  padding: 44px 56px;
+  min-height: 100vh;
+  background: #f8fbff;
+}
+
+/* Page heading */
+h2 {
+  margin: 0 0 20px;
+  color: #111827;
+  font-weight: 800;
+  letter-spacing: .2px;
+}
+
+/* Informational/empty message block */
+.empty,
+.notification {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+  color: #374151;
+  box-shadow: 0 8px 20px rgba(2, 6, 23, 0.06);
+}
+
+/* One card per appointment entry */
+.rating-card {
+  background: #ffffff;
+  border: 1px solid #e6e9f0;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 12px 28px rgba(2, 6, 23, 0.06);
+}
+
+/* Header row inside each card */
+.rating-header {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+  align-items: center;
+}
+
+/* Small status chips */
+.chip {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1;
+}
+.chip-green { background: #ecfdf5; color: #065f46; }
+.chip-blue  { background: #eff6ff; color: #1e3a8a; }
+
+/* Key-value line for doctor/customer info */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 8px;
+  color: #1f2937;
+}
+.muted { color: #6b7280; }
+
+/* Labels above inputs */
+.rating-card label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 700;
+  color: #111827;
+  font-size: 14px;
+}
+
+/* Text areas (comment box) */
+.rating-card textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  margin-top: 6px;
+  background: #fff;
+  color: #0f172a;
+  resize: vertical;
+  min-height: 88px;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.rating-card textarea:focus {
+  outline: none;
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.18);
+}
+
+/* Fieldset wrapper used for radio groups */
+.fieldset {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px;
+  margin-top: 10px;
+  background: #fbfbff;
+}
+.fieldset legend {
+  padding: 0 6px;
+  font-weight: 800;
+  color: #111827;
+  font-size: 13px;
+}
+
+/* Horizontal group of radio options (5 columns) */
+.score-group {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(120px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Each radio option behaves like a compact pill */
+.score-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid #dbe2ea;
+  border-radius: 10px;
+  background: #ffffff;
+  cursor: pointer;
+  user-select: none;
+  transition: border-color .15s ease, box-shadow .15s ease, background .15s ease;
+}
+
+/* Style native radio and its color */
+.score-option input[type="radio"] {
+  accent-color: #7c3aed;
+  margin: 0;
+}
+
+/* When checked, emphasize label text */
+.score-option input[type="radio"]:checked + span {
+  color: #7c3aed;
+  font-weight: 800;
+}
+
+/* Hover feedback for radio containers */
+.score-option:hover {
+  border-color: #c7cfda;
+  box-shadow: 0 6px 16px rgba(2, 6, 23, 0.06);
+  background: #fafaff;
+}
+
+/* Small helper text under groups */
+.hint {
+  color: #6b7280;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+/* Submit area */
+.actions {
+  margin-top: 14px;
+}
+
+/* Primary action button */
+.rating-card button {
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #7c3aed;
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: .3px;
+  cursor: pointer;
+  text-transform: uppercase;
+  box-shadow: 0 10px 22px rgba(124, 58, 237, 0.25);
+  transition: transform .06s ease, background .15s ease, box-shadow .15s ease;
+}
+.rating-card button:hover {
+  background: #6d28d9;
+  box-shadow: 0 14px 28px rgba(124, 58, 237, 0.35);
+}
+.rating-card button:active {
+  transform: translateY(1px);
+}
+
+/* Small screens */
+@media (max-width: 900px) {
+  .main-content { margin-left: 0; padding: 24px; }
+  .score-group { grid-template-columns: repeat(2, 1fr); }
+}

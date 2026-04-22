@@ -1,0 +1,110 @@
+/* General page setup */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Verdana, sans-serif;
+  background: #f3f6fb;
+  color: #0f172a;
+}
+
+/* Main content area aligned with left sidebar */
+.main-content {
+  margin-left: 220px;
+  padding: 48px 56px;
+  min-height: 100vh;
+  background: #f9fbff;
+}
+
+/* Page title with a subtle accent line */
+h2 {
+  margin: 0 0 24px;
+  color: #0f172a;
+  font-weight: 800;
+  letter-spacing: .2px;
+  position: relative;
+}
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #0ea5e9, #6366f1);
+}
+
+/* Summary cards arranged in a responsive grid */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+/* Individual summary card */
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 18px 16px;
+  text-align: center;
+  box-shadow: 0 10px 22px rgba(2, 6, 23, 0.06);
+  transition: transform .08s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+/* Number emphasis */
+.card h3 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+/* Caption text */
+.card p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Hover feedback for cards */
+.card:hover {
+  transform: translateY(-2px);
+  border-color: #cbd5e1;
+  box-shadow: 0 16px 32px rgba(2, 6, 23, 0.12);
+}
+
+/* Chart container with framed appearance */
+#roleChart {
+  width: 100%;
+  min-height: 440px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 12px 28px rgba(2, 6, 23, 0.08);
+  position: relative;
+}
+
+/* Decorative accent on the chart container */
+#roleChart::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  background: linear-gradient(90deg, #0ea5e9, #6366f1);
+}
+
+/* Small screens */
+@media (max-width: 900px) {
+  .main-content {
+    margin-left: 0;
+    padding: 24px;
+  }
+  #roleChart {
+    min-height: 380px;
+    padding: 16px;
+  }
+}

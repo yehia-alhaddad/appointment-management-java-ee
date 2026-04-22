@@ -1,0 +1,139 @@
+/* Base page styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f8fb;
+  color: #0f172a;
+}
+
+/* Main area aligned with the left sidebar */
+.main-content {
+  margin-left: 220px;
+  padding: 48px 56px;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+/* Page title */
+h2 {
+  color: #0f172a;
+  font-size: 28px;
+  font-weight: 800;
+  margin: 0 0 20px;
+  letter-spacing: .2px;
+}
+
+/* Success feedback */
+.success-message {
+  color: #065f46;
+  background-color: #ecfdf5;
+  border-left: 6px solid #10b981;
+  padding: 10px 14px;
+  border-radius: 10px;
+  width: fit-content;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+/* Profile form container */
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(2, 6, 23, 0.08);
+  width: 100%;
+  max-width: 560px;
+}
+
+/* Field labels */
+.profile-form label {
+  font-weight: 800;
+  color: #111827;
+  font-size: 14px;
+}
+
+/* Text and email inputs */
+.profile-form input[type="text"],
+.profile-form input[type="email"] {
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 15px;
+  background: #ffffff;
+  color: #0f172a;
+  transition: border-color .2s ease, box-shadow .2s ease;
+  box-sizing: border-box;
+}
+
+/* Placeholder color */
+.profile-form input::placeholder {
+  color: #94a3b8;
+}
+
+/* Focus ring for inputs */
+.profile-form input[type="text"]:focus,
+.profile-form input[type="email"]:focus {
+  outline: none;
+  border-color: #0e7490;
+  box-shadow: 0 0 0 4px rgba(14, 116, 144, 0.18);
+}
+
+/* Disabled inputs */
+.profile-form input:disabled {
+  background: #f1f5f9;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+/* Submit button */
+.submit-btn {
+  background-color: #0e7490;
+  color: #ffffff;
+  border: none;
+  padding: 12px 18px;
+  font-size: 15px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 800;
+  letter-spacing: .3px;
+  text-transform: uppercase;
+  transition: background-color .15s ease, box-shadow .15s ease, transform .06s ease;
+  margin-top: 6px;
+}
+
+/* Button states */
+.submit-btn:hover {
+  background-color: #0b5c71;
+  box-shadow: 0 10px 22px rgba(14, 116, 144, 0.25);
+}
+.submit-btn:active {
+  transform: translateY(1px);
+}
+.submit-btn:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .main-content {
+    margin-left: 0;
+    padding: 24px;
+    align-items: stretch;
+  }
+  .profile-form {
+    padding: 22px;
+    max-width: 100%;
+    border-radius: 12px;
+  }
+  h2 {
+    font-size: 24px;
+  }
+}

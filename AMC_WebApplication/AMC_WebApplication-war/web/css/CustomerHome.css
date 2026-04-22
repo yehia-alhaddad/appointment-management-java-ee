@@ -1,0 +1,91 @@
+/* Base page styles */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(180deg, #f5f9ff, #f1f5f9);
+  color: #0f172a;
+}
+
+/* Main content area (aligned with sidebar width) */
+.main-content {
+  margin-left: 250px;
+  padding: 48px 56px;
+  min-height: 100vh;
+}
+
+/* Page heading */
+h2 {
+  margin: 0;
+  color: #0f172a;
+  font-weight: 800;
+  letter-spacing: .2px;
+}
+
+/* Grid of quick links */
+.dashboard-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 28px;
+}
+
+/* Card appearance */
+.card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  background: #ffffff;
+  color: #0f172a;
+  padding: 22px 24px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 10px 22px rgba(2, 6, 23, 0.06);
+  transition: transform .08s ease, box-shadow .15s ease, border-color .15s ease, background .15s ease;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  min-height: 84px;
+}
+
+/* Hover and focus states */
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px rgba(2, 6, 23, 0.12);
+  border-color: #94a3b8;
+  background: #f8fafc;
+}
+.card:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.28);
+  border-color: #0ea5e9;
+}
+
+/* Emphasis style for the sign-out action */
+.logout {
+  background: #fff1f2;
+  color: #9f1239;
+  border-color: #fecdd3;
+}
+.logout:hover {
+  background: #ffe4e6;
+  border-color: #fda4af;
+  box-shadow: 0 16px 32px rgba(190, 18, 60, 0.15);
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .main-content {
+    margin-left: 0;
+    padding: 24px;
+  }
+  .dashboard-links {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .card {
+    font-size: 16px;
+    padding: 18px 20px;
+    min-height: 72px;
+  }
+}

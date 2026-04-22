@@ -1,0 +1,133 @@
+/* === Manager Ratings Styles (Unified with DoctorHistory) === */
+
+/* Base */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(180deg, #f7fafc, #eef2f7);
+  margin: 0;
+  padding: 0;
+  color: #0f172a;
+}
+
+/* Content area */
+.main-content {
+  margin-left: 240px;
+  padding: 48px 56px;
+  background: #ffffff;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Heading */
+h2 {
+  margin: 0 0 20px;
+  color: #0f172a;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  position: relative;
+}
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #6366f1, #7c3aed);
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.tabs button {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.tabs button:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+.tabs button.active {
+  background: #eef2ff;
+  border-color: #6366f1;
+  color: #3730a3;
+}
+
+/* Notice card */
+.notice {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(2,6,23,0.06);
+  margin-bottom: 16px;
+  color: #334155;
+}
+
+/* Tab content */
+.tab-content {
+  margin-top: 6px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 8px 22px rgba(2, 6, 23, 0.06);
+  animation: fadeIn 0.25s ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 10px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+table thead th {
+  padding: 12px 14px;
+  text-align: left;
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: linear-gradient(180deg, #6366f1, #7c3aed);
+}
+table tbody td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #0f172a;
+  font-size: 15px;
+}
+table tbody tr:nth-child(even) { background: #f9fafb; }
+table tbody tr:hover { background: #eef2ff; }
+td.wrap {
+  white-space: normal;
+  max-width: 420px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .main-content { margin-left: 0; padding: 24px; }
+  .tab-content { padding: 16px; overflow-x: auto; }
+  table th, table td { white-space: nowrap; }
+}

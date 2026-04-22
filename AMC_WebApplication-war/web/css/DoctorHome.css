@@ -1,0 +1,70 @@
+/* === DoctorHome Styles === */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", system-ui, Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(180deg, #f0f9ff, #ecfeff);
+  color: #0f172a;
+}
+
+.main-content {
+  margin-left: 240px;
+  padding: 48px 56px;
+  min-height: 100vh;
+}
+
+h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #2563eb;
+  margin-bottom: 28px;
+}
+
+.welcome-msg {
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+/* Cards grid */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.card h3 {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-weight: 700;
+}
+.card p {
+  font-size: 14px;
+  color: #475569;
+  flex-grow: 1;
+}
+
+/* Button inside card */
+.card .btn {
+  margin-top: 16px;
+  display: inline-block;
+  padding: 10px 16px;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  text-align: center;
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+.card .btn:hover {
+  background: #1d4ed8;
+  box-shadow: 0 6px 16px rgba(37,99,235,0.35);
+}

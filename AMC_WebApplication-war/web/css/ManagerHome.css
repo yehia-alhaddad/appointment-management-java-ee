@@ -1,0 +1,145 @@
+/* === Admin Dashboard Styles === */
+
+/* 🌐 General page setup */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Verdana, sans-serif;
+  background: #f3f6fb;
+  color: #0f172a;
+}
+
+/* 🏠 Main content aligned with sidebar */
+.main-content {
+  margin-left: 220px;
+  padding: 48px 56px;
+  min-height: 100vh;
+  background: #f9fbff;
+}
+
+/* 🔹 Page title */
+h2 {
+  margin: 0 0 24px;
+  color: #0f172a;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  position: relative;
+}
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #0ea5e9, #6366f1);
+}
+
+/* 📊 KPI Cards */
+.kpi-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+.kpi-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 22px 18px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(2, 6, 23, 0.06);
+  transition: transform 0.08s ease, box-shadow 0.15s ease;
+}
+.kpi-card h3 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  color: #0f172a;
+}
+.kpi-card p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+.kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(2, 6, 23, 0.12);
+}
+
+/* 📌 Section headings */
+.section {
+  margin-bottom: 32px;
+}
+.section h3 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  font-weight: 800;
+  color: #0f172a;
+  border-left: 5px solid #0ea5e9;
+  padding-left: 10px;
+}
+
+/* 🚀 Quick Actions */
+.quick-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+.quick-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 18px;
+  text-align: center;
+  font-weight: 700;
+  color: #0e7490;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(2, 6, 23, 0.06);
+  transition: background 0.15s ease, transform 0.08s ease, box-shadow 0.15s ease;
+}
+.quick-card:hover {
+  background: #f0f9ff;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(2, 6, 23, 0.12);
+}
+
+/* 📊 Chart container (Google Column Chart) */
+#roleChart {
+  width: 100%;
+  min-height: 420px;
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 12px 28px rgba(2, 6, 23, 0.08);
+  margin-top: 12px;
+  position: relative;
+}
+
+/* Decorative accent bar */
+#roleChart::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
+  background: linear-gradient(90deg, #0ea5e9, #6366f1);
+}
+
+/* 📱 Responsive */
+@media (max-width: 900px) {
+  .main-content {
+    margin-left: 0;
+    padding: 24px;
+  }
+  .kpi-container,
+  .quick-actions {
+    grid-template-columns: 1fr 1fr;
+  }
+  #roleChart {
+    min-height: 360px;
+    padding: 14px;
+  }
+}

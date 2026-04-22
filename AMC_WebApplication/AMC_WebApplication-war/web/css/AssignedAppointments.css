@@ -1,0 +1,156 @@
+/* Main content area */
+.main-content {
+  margin-left: 240px;
+  padding: 48px 56px;
+  background: #f6f7fb;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #0f172a;
+}
+
+/* Page heading */
+h2 {
+  margin: 0 0 24px;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  color: #0f172a;
+  position: relative;
+}
+
+/* Decorative line under heading */
+h2::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 999px;
+  /* indigo gradient */
+  background: linear-gradient(90deg, #6D28D9, #5B21B6);
+}
+
+/* Appointment table */
+.appointments-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(2, 6, 23, 0.08);
+}
+
+/* Table header cells */
+.appointments-table thead th {
+  position: sticky; /* safe fallback: will be static if unsupported */
+  top: 0;
+  z-index: 1;
+  text-align: left;
+  padding: 16px 18px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  font-size: 12px;
+  color: #ffffff;
+  background: linear-gradient(180deg, #6D28D9, #5B21B6);
+  border: none;
+}
+
+/* Table body cells */
+.appointments-table td {
+  padding: 14px 18px;
+  border: none;
+  border-bottom: 1px solid #eef2ff;
+  vertical-align: middle;
+  color: #0f172a;
+}
+
+/* Row striping and hover */
+.appointments-table tbody tr:nth-child(even) { background: #fafaff; }
+.appointments-table tbody tr:hover { background: #EDE9FE; }
+
+/* Inputs in cells */
+.appointments-table input[type="number"],
+.appointments-table textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #0f172a;
+  outline: none;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+  font: inherit;
+  resize: vertical;
+  min-height: 40px;
+  box-sizing: border-box;
+}
+
+/* Input focus ring */
+.appointments-table input[type="number"]:focus,
+.appointments-table textarea:focus {
+  border-color: #6D28D9;
+  box-shadow: 0 0 0 4px rgba(109, 40, 217, 0.25);
+}
+
+/* Hide number spinners where supported */
+.appointments-table input[type="number"]::-webkit-outer-spin-button,
+.appointments-table input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.appointments-table input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Primary action button */
+.submit-btn,
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 999px;
+  background: #6D28D9;
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  text-transform: uppercase;
+  box-shadow: 0 6px 16px rgba(109, 40, 217, 0.25);
+  transition: transform 0.06s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+/* Button hover and active */
+.submit-btn:hover,
+button:hover {
+  background: #5B21B6;
+  box-shadow: 0 10px 24px rgba(109, 40, 217, 0.35);
+}
+.submit-btn:active,
+button:active {
+  transform: translateY(1px);
+}
+
+/* Informational messages */
+.no-appointments,
+.message,
+.notification {
+  background: #ffffff;
+  border-left: 6px solid #6D28D9;
+  padding: 14px 16px;
+  border-radius: 12px;
+  color: #64748b;
+  box-shadow: 0 6px 16px rgba(2, 6, 23, 0.06);
+}
+
+/* Small screens */
+@media (max-width: 900px) {
+  .main-content { margin-left: 0; padding: 24px; }
+  .appointments-table { display: block; overflow-x: auto; }
+  .appointments-table thead th { font-size: 11px; }
+  .appointments-table td { white-space: nowrap; }
+}

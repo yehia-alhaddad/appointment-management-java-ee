@@ -1,0 +1,89 @@
+/* === AssignedAppointments Styles === */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", system-ui, Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(180deg, #f0f9ff, #ecfeff);
+  color: #0f172a;
+}
+
+/* Content area */
+.main-content {
+  margin-left: 240px;
+  padding: 48px 56px;
+  min-height: 100vh;
+}
+
+/* Page heading */
+h2 {
+  color: #2563eb;
+  margin: 0 0 24px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+/* Appointments table */
+.appointments-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.appointments-table th {
+  text-align: left;
+  padding: 14px 16px;
+  background: #2563eb;
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.appointments-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+/* Feedback form */
+.feedback-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  resize: vertical;
+  margin-top: 6px;
+}
+
+.feedback-form button {
+  margin-top: 8px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feedback-form button:hover {
+  background: #1d4ed8;
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.25);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .main-content {
+    margin-left: 0;
+    padding: 24px;
+  }
+  .appointments-table th,
+  .appointments-table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+}
