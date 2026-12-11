@@ -1,10 +1,9 @@
-# Enterprise Appointment Management (Java EE)
+# Appointment Management System (Java EE)
 
-"AMC Web Application," an enterprise-grade appointment management clinic platform engineered using robust Java Enterprise Edition (EJB) architecture.
+Enterprise Java EE web application for managing appointments, built with EJB and Web Application (WAR) modules.
 
-## Features
-* Deep integration of robust session-beans and Entity mappings.
-* Backend object-relational mapping models (`MyAppointment`, `MyUser`, `Payment`, `Rating`).
-* Secure, scalable transactional logic across a distributed server context.
-
-*Academic Project - Year 3*
+## Structure
+- `AMC_WebApplication-ejb/` — Enterprise JavaBeans (EJB) business logic and persistence layer.
+- `AMC_WebApplication-war/` — Web tier (servlets/JSP/JSF).
+- `AMC_WebApplication/` — Enterprise Application (EAR) configuration.
+- `build.xml` — Apache Ant build script.
