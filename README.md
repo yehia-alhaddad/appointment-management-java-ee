@@ -1,9 +1,12 @@
-# Appointment Management System (Java EE)
+# Enterprise Appointment Management System
 
-Enterprise Java EE web application for managing appointments, built with EJB and Web Application (WAR) modules.
+A multi-tier Java Enterprise Edition (Java EE) web application for scheduling, tracking, and managing appointments.
 
-## Structure
-- `AMC_WebApplication-ejb/` — Enterprise JavaBeans (EJB) business logic and persistence layer.
-- `AMC_WebApplication-war/` — Web tier (servlets/JSP/JSF).
-- `AMC_WebApplication/` — Enterprise Application (EAR) configuration.
-- `build.xml` — Apache Ant build script.
+## Architecture
+- `AMC_WebApplication-ejb/` — Enterprise JavaBeans (EJB) layer handling business logic and data persistence
+- `AMC_WebApplication-war/` — Web presentation tier
+- `AMC_WebApplication/` — Enterprise Application (EAR) packaging and deployment descriptors
+- `build.xml` — Apache Ant build configuration
+
+## Tech Stack
+- Java EE (EJB, Servlets/JSP/JSF), Apache Ant
